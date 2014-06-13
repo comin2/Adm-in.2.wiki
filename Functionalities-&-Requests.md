@@ -7,8 +7,8 @@ Current functionalities
 * CSS easy to read and modify (compiled using [peteboere/css-crush](https://github.com/peteboere/css-crush))
 
 
-Need a specific functionality?
-==============================
+Need anything else?
+===================
 
 Just write it in the following list and we'll see what can be done:
 
