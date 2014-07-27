@@ -5,12 +5,17 @@ Welcome to the Adm'in.2 wiki!
 Feel free to share about Adm'in.2 here
 
 
-# About CSS Crush
+# About LESS
 
-If you've been through the code, you may have noticed that we use CSS Crush.
+If you've been through the code, you may have noticed that we use LESS.
 
 What is it?
 
-Well, it's a CSS pre-processor created by @peteboere, entirely written in PHP.
+Well, it's a CSS pre-processor that can be used on the command-line.
 
 If you want to use your own pre-processor, feel free to fork the project to adapt it!
+
+
+# About Sublime Text
+
+As we use Sublime Text every day, it has become simple to offer you the project file, which contains some Build Systems so that you can easily compile the LESS files.
