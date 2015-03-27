@@ -1,6 +1,6 @@
 # We do!
 
-Well, first of all, we use it on our very own website : <http://www.comin2.com/>
+Well, first of all, we use it on [our very own website](http://www.comin2.com/) to manage its content in the back-office.
 
 The transition from our previous home-made interface took about 1½ hour for the HTML part. The JavaScript needed some more adjustments as the markup it relied on had changed.
 
