@@ -1,8 +1,8 @@
 # We do!
 
-Well, first of all, we use it on our website : http://www.comin2.com/ 
+Well, first of all, we use it on our very own website : <http://www.comin2.com/>
 
-The transition from our previous home-made interface took about 1½ hour for the HTML part. Only the JavaScript needed some more adjustments as the markup it relied on had changed.
+The transition from our previous home-made interface took about 1½ hour for the HTML part. The JavaScript needed some more adjustments as the markup it relied on had changed.
 
 
 # You do!
