@@ -7,7 +7,7 @@ The toasts all appear in a container (`#toasts-container`) created when the plug
 Showing a toast to the user is pretty straight-forward:
 
 ```javascript
-new Admin2.Toast("I'm a toast");
+new Admin2.Toast('I am a toast');
 ```
 
 # Duration
@@ -15,7 +15,7 @@ new Admin2.Toast("I'm a toast");
 If you want to make the toast a little longer or make it disappear more quickly, you can use the second parameter:
 
 ```javascript
-new Admin2.Toast("I'm a toast", 5000); // The toasts will appear for 5 seconds
+new Admin2.Toast('I am a loooooong toast', 5000); // The toasts will appear for 5 seconds
 ```
 
 ## Default values
