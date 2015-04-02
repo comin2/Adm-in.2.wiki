@@ -61,7 +61,9 @@ var config = {
 ### Options available
 
 * `content` (**required**) : The content of the button. Can be any HTML string you want (but you may want to keep it simple)
-* `command` (**optional**) : The parameter to use with `execCommand`. Should be part of [the following list](https://developer.mozilla.org/en-US/docs/Web/API/Document/execCommand#Commands)
-* `customCommand` (**optional**) : Your custom command to execute when the button is clicked. `this` will be the `TextEditor` object and the first and only argument will be the `button` object you're editing
-* `className` (**optional**) : The HTML `class` attribute to apply to the button element
-* `title` (**optional**) : The HTML `title` attribute to apply to the button element (may be useful to describe what it does)
+* `command` (*optional*) : The parameter to use with `execCommand`. Should be part of [the following list](https://developer.mozilla.org/en-US/docs/Web/API/Document/execCommand#Commands)
+* `customCommand` (*optional*) : Your custom command to execute when the button is clicked. `this` will be the `TextEditor` object and the first and only argument will be the `button` object you're editing
+* `className` (*optional*) : The HTML `class` attribute to apply to the button element
+* `title` (*optional*) : The HTML `title` attribute to apply to the button element (may be useful to describe what it does)
+
+Note that you should provide at least one the `command` or `customCommand` key to make the button do something. If you don't, pressing it will only refresh the content of the `textarea`, which is already done automatically when typing into the replacement `div`.
