@@ -5,6 +5,14 @@ var area = document.getElementById('my-textarea');
 new Admin2.TextEditor(area);
 ```
 
+Or you can simply use the appropriate `class` in you HTML : 
+
+```html
+<textarea class="text-editor"></textarea>
+```
+
+The plugin automatically changes the `textarea`s with the `text-editor` class into a text editor.
+
 # Customization
 
 You can override some config if you like : 
