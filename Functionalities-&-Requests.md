@@ -1,17 +1,1 @@
-Current functionalities
-=======================
-
-* Responsive
-* Basic columns (to be improved)
-* Customizable sidebar
-* CSS easy to read and modify (compiled using [peteboere/css-crush](https://github.com/peteboere/css-crush))
-* Custom form elements
-
-
-Need anything else?
-===================
-
-Just write it in the following list and we'll see what can be done:
-
-* Advanced columns
-* Widgets styles
+If you need more functionalities or an option for an existing one, simply [create a new issue](https://github.com/comin2/Adm-in.2/issues/new) and we'll get back to you ;) 
